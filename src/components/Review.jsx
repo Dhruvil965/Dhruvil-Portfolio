@@ -48,7 +48,7 @@ const Review = () => {
     >
         <div className="container">
             <h2 className="headline-2 mb-8">
-                What our customers say
+                What My Customers Say
                 </h2>
                 <div className="flex items-stretch gap-3 w-fit">
                   {reviews.map(({content,name,imgSrc,company},key) => (
